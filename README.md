@@ -24,10 +24,10 @@ Más info oficial 👉 [Microsoft AI-900: Azure AI Fundamentals](https://learn.m
 
 ## 📜 Certificación obtenida
 
-Este repositorio está creado a partir de la experiencia personal al preparar y aprobar el examen **Microsoft Azure AI Fundamentals (AI-900)** ✅.  
+Este repositorio está creado a partir de la experiencia personal al preparar y aprobar el examen **Microsoft Azure AI Fundamentals (AI-900)**.  
 
-📌 Aquí puedes consultar la certificación oficial:  
-[Credencial de Microsoft AI-900](https://learn.microsoft.com/certifications/exams/ai-900/)  
+Aquí puedes consultar la certificación oficial:  
+[Credencial de Microsoft AI-900](https://www.credly.com/earner/earned/badge/38bf6704-34bb-4ad3-8cdc-2d8a398dd27b)  
 
 El objetivo es ayudar a más personas a certificarse compartiendo preguntas prácticas, consejos y recursos de estudio.
 
